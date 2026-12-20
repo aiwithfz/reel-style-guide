@@ -1,0 +1,6 @@
+# Required
+numpy>=1.22
+# Optional: time labels on the contact sheets (either one)
+opencv-python>=4.6
+# Optional: speech speed (words per minute) + hook text. Uses the GPU if CUDA works, else the CPU.
+faster-whisper>=1.0
