@@ -15,6 +15,9 @@ Give your AI agent a folder of reference reels (Instagram Reels, YouTube Shorts,
 Works with **Claude Code**, **Google Antigravity** and any agent that reads `SKILL.md` skills.
 Everything runs on your own computer.
 
+📝 **From the Antigravity video?** All 8 prompts I used are in
+[`prompts/antigravity-video-editing-prompts.md`](prompts/antigravity-video-editing-prompts.md). Each one is shown exactly as typed, plus a copy-paste version.
+
 ---
 
 ## What you need
